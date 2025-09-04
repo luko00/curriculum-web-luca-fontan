@@ -40,11 +40,6 @@ document.addEventListener('DOMContentLoaded', function() {
         });
     });
 
-    // Download CV button functionality
-    document.getElementById('downloadCV').addEventListener('click', function() {
-        alert('En una implementación real, este botón descargaría tu CV en formato PDF.\n\nEstoy preparando mi CV profesional para cuando comience mi búsqueda laboral en 2025.');
-    });
-
     // Add animation to skill bars when they come into view
     const skillBars = document.querySelectorAll('.progress-bar');
     
